@@ -1,6 +1,7 @@
 #!/bin/sh
 
 PKGNAME=squashfs-tools
+SUPPORTEDARCHES="x86_64"
 DESCRIPTION="CI probe for non-interactive dependency installation"
 
 . "$(dirname "$0")/common.sh"
